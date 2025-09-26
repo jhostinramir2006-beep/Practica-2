@@ -1,0 +1,53 @@
+Personajes:
+1|adf||450|45|5|8|45
+3|adsfa|afgae|0|12|4|1|50
+$
+Historial:
+1|26/09/2025 14:21:01|adf|adsfa|adf
+- adf ataca a adsfa - Daño:20 HP->435
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->415
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->395
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->375
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->355
+- adf ataca a adsfa - Daño:20 HP->335
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->315
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->295
+- adsfa ataca a adf - Daño:0 HP->450
+- adf ataca a adsfa - Daño:20 HP->275
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->255
+- adf ataca a adsfa - Daño:20 HP->235
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->215
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->195
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->175
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->155
+- adf ataca a adsfa - Falló (esquiva)
+- adsfa ataca a adf - Daño:0 HP->450
+- adf ataca a adsfa - Daño:20 HP->135
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->115
+- adsfa ataca a adf - Daño:0 HP->450
+- adf ataca a adsfa - Daño:20 HP->95
+- adsfa ataca a adf - Daño:0 HP->450
+- adf ataca a adsfa - Daño:20 HP->75
+- adf ataca a adsfa - Daño:20 HP->55
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->35
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->15
+- adsfa ataca a adf - Daño:0 HP->450
+- adf ataca a adsfa - Falló (esquiva)
+- adsfa ataca a adf - Falló (esquiva)
+- adf ataca a adsfa - Daño:20 HP->0
+- Ganador: adf
+- adsfa ha sido derrotado.
